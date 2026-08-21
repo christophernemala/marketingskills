@@ -83,6 +83,8 @@ After (embodies trait):
 
 ### Preferred Terms
 
+Illustrative starting points, not blanket substitutions. Keep the original word where it carries precise technical or domain meaning.
+
 | Avoid | Prefer | Why |
 |-------|--------|-----|
 | utilize | use | Simpler |
@@ -111,7 +113,7 @@ After (embodies trait):
 | manpower | workforce, team | Resource discussions |
 | crazy, insane | surprising, wild | Emphasis |
 | blind spot | gap, oversight | Describing misses |
-| wheelchair-bound | wheelchair user | Person-first |
+| wheelchair-bound | wheelchair user | Identity-first/community-preferred — follow the individual's or community's stated preference |
 
 ---
 
@@ -147,14 +149,16 @@ After (embodies trait):
 
 # [Company] Editorial Quick Reference
 
-## Voice in 5 Words
+## Voice in 3-5 Words
+
 1. [Trait]
 2. [Trait]
 3. [Trait]
-4. [Trait]
-5. [Trait]
+4. [Trait, if used]
+5. [Trait, if used]
 
 ## Top 5 Rules
+
 1. [Most important rule]
 2. [Second rule]
 3. [Third rule]
@@ -178,9 +182,11 @@ After (embodies trait):
 | [Preferred] | [Avoid] |
 
 ## When in Doubt
+
 [Single sentence guidance for edge cases]
 
 ## Questions?
+
 Contact: [Person or channel]
 
 ---
@@ -217,6 +223,14 @@ Contact: [Person or channel]
 - [ ] Meta description written
 - [ ] Target keyword present
 - [ ] Alt text on images
+
+**Accessibility:**
+- [ ] Alt text describes image content and purpose
+- [ ] Link text is descriptive out of context (not "click here")
+- [ ] Heading hierarchy is sequential (no skipped levels)
+- [ ] Meaning does not depend on color alone
+- [ ] Tables have header rows
+- [ ] Video and audio have captions or transcripts
 
 **Legal & Compliance:**
 - [ ] Disclosures included (if needed)

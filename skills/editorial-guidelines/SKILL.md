@@ -17,17 +17,20 @@ If `.agents/product-marketing-context.md` exists (or `.claude/product-marketing-
 Gather this context (ask if not provided):
 
 ### 1. Brand Context
+
 - What does the company do?
 - Who is the target audience?
 - What's the brand personality? (e.g., playful, professional, bold, understated)
 - Are there existing brand guidelines or values?
 
 ### 2. Content Landscape
+
 - What types of content do you create? (blog, email, social, docs, ads)
 - Who creates content? (internal team, freelancers, agencies)
 - What content problems are you trying to solve? (inconsistency, off-brand writing, unclear standards)
 
 ### 3. Existing Materials
+
 - Do you have any existing style guides or writing rules?
 - Are there content examples that represent your ideal voice?
 - Are there examples of what you *don't* want?
@@ -60,7 +63,8 @@ For each voice trait, provide:
 - **Examples**: Before/after comparisons
 
 Example:
-```
+
+```markdown
 **Confident**
 We know our stuff and share it without hedging.
 
@@ -136,6 +140,8 @@ Document your house style for common decisions. Be specific.
 
 #### Preferred Terms
 
+These pairs are illustrative starting points, not blanket find-and-replace rules. Keep the original term where it carries precise technical or domain meaning — "implement" in an engineering spec is not the same as "set up."
+
 | Instead of | Use |
 |------------|-----|
 | Utilize | Use |
@@ -173,16 +179,18 @@ Document your house style for common decisions. Be specific.
 
 ### 4. Content Structure
 
+The numbers below are common defaults. Validate them against your own channels and audience — platform limits change, and technical or long-form audiences tolerate different lengths than consumer ones.
+
 #### Headlines and Titles
 
-- Character limits by type (blog: 60, email subject: 50, social: varies)
+- Character limits by type (starting points: blog ~60, email subject ~50, social varies by platform)
 - Headline formulas that work for your brand
 - Words to include/avoid in headlines
 
 #### Paragraphs and Sentences
 
-- Maximum paragraph length (2-4 sentences for web)
-- Sentence length guidance (mix short and medium, cap at 25 words)
+- Maximum paragraph length (2-4 sentences is a common web default)
+- Sentence length guidance (mix short and medium; ~25 words is a typical ceiling)
 - One idea per paragraph
 
 #### Scannability
@@ -244,6 +252,7 @@ Document your house style for common decisions. Be specific.
 - [ ] SEO fields complete (if applicable)
 - [ ] CTA present and clear
 - [ ] Mobile-friendly formatting
+- [ ] Accessibility reviewed (alt text, descriptive link text, sequential heading levels, meaning not conveyed by color alone, captions or transcripts for media)
 
 #### Review Process
 
@@ -259,24 +268,36 @@ Document your content review workflow:
 
 ## Output Format
 
+Read [references/templates.md](references/templates.md) before drafting — it has a fill-in template for each section below.
+
 When creating editorial guidelines, deliver:
 
 ### 1. Executive Summary
+
 One-page overview of voice, key principles, and quick reference rules.
 
 ### 2. Voice and Tone Guide
+
 Detailed voice definition with examples for each trait and context.
 
 ### 3. Grammar and Style Reference
+
 House style decisions with clear examples.
 
 ### 4. Word Lists
+
 Preferred terms, product terminology, and words to avoid.
 
 ### 5. Content-Type Guidelines
+
 Standards specific to each content format.
 
-### 6. Quick Reference Card
+### 6. Quality Standards and Review Process
+
+The pre-publish checklist (including accessibility) and the review workflow from draft to publish.
+
+### 7. Quick Reference Card
+
 One-page cheat sheet for daily use.
 
 ---
@@ -331,6 +352,12 @@ Don't try to document everything at once. Prioritize:
 3. What content types do you create most frequently?
 4. Who will use these guidelines (internal team, freelancers, agencies)?
 5. How will these guidelines be distributed and referenced?
+
+---
+
+## References
+
+- **[Templates](references/templates.md)**: Fill-in templates for voice definitions, tone matrices, grammar reference, word lists, content-type standards, the one-page cheat sheet, and the pre-publish review checklist
 
 ---
 
